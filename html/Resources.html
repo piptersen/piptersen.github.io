@@ -8,8 +8,9 @@
 	<head>
 		<title>Professional Resources</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/custom.css?v=2026-12" />
 	</head>
 	<body class="is-preload">
 			<section id="header">
@@ -22,8 +23,9 @@
 				<nav id="nav">
 					<ul>
 						<li><a href="../index.html" class="active">Home</a></li>
-						<li><a href="#two">NSF GRFP Advice</a></li>
-						<li><a href="#three">Building This Website</a></li>
+						<li><a href="#two">Animations</a></li>
+						<li><a href="#three">NSF GRFP Advice</a></li>
+						<li><a href="#four">Building This Website</a></li>
 					</ul>
 				</nav>
 				<footer>
@@ -55,17 +57,71 @@
 
 							<section id="two">
 								<div class="container">
-									<h3> Animations</h3>
-									<p> 
+									<h3>Animations</h3>
+									<p>
 									Something essential for modern research is science communication. (To me) the most effective way to communicate a
-									complex idea is through an informative animation. For all my projects, I try and make some sort of animation 
-									to communicate the big ideas. For my animations, I use the package 
+									complex idea is through an informative animation. For all my projects, I try and make some sort of animation
+									to communicate the big ideas. For my animations, I use the package
 									<a href="https://docs.manim.community/en/stable/installation.html"><em>Manim</em></a>, which is an intuitive tool used
-									for creating custom animations using Python. Originally designed for the YouTube channel 3blue1brown, there is now 
-									a huge community version with tons of documentation and examples to get started.</br>
-									I upload my animations to <a href="https://google.drive">Google Drive</a> and the <a href="https://github.com/piptersen/LIM_RRL_ConeView/">code to GitHub </a>and you are free to use or edit them for your own needs, just please cite/reference 
-									me in some way :). Also, not required but would love to hear if you end up using any of them!
+									for creating custom animations using Python. Originally designed for the YouTube channel 3blue1brown, there is now
+									a huge community version with tons of documentation and examples to get started.
 									</p>
+
+									<div class="credit-note">
+										<p><strong>Please feel free to use these!</strong> Everything below is free to download and use in your
+										talks, classes, and outreach, and the <a href="https://github.com/piptersen/LIM_RRL_ConeView/">code is on GitHub</a>
+										if you'd like to tweak them. If you do use one, I'd be grateful for a small credit, something like
+										<code>Animation: Pip Petersen (piptersen.github.io)</code>, and I'd love to hear where it ended up, so
+										<a href="mailto:speter7@uw.edu">drop me a note</a> if you're up for it!</p>
+									</div>
+
+									<div class="features">
+										<article>
+											<div class="image">
+												<video controls playsinline preload="none" poster="../animations/posters/LineIntensityMapping.jpg">
+													<source src="../animations/LineIntensityMapping.mp4" type="video/mp4" />
+												</video>
+											</div>
+											<div class="inner">
+												<h4>Line Intensity Mapping</h4>
+												<p class="anim-meta">37 s &middot; 1080p</p>
+												<p>Instead of cataloging individual galaxies, line intensity mapping measures the combined glow of a spectral line across the sky, stacking frequency channels into a 3D intensity cube where observed frequency tells you redshift.</p>
+												<ul class="actions">
+													<li><a href="../animations/LineIntensityMapping.mp4" download class="button small icon solid fa-download">Download MP4 (2.1 MB)</a></li>
+												</ul>
+											</div>
+										</article>
+										<article>
+											<div class="image">
+												<video controls playsinline preload="none" poster="../animations/posters/EnergyDensities.jpg">
+													<source src="../animations/EnergyDensities.mp4" type="video/mp4" />
+												</video>
+											</div>
+											<div class="inner">
+												<h4>Energy Densities of the Universe</h4>
+												<p class="anim-meta">14 s &middot; 1080p</p>
+												<p>As the universe expands, matter spreads out, light spreads out <em>and</em> gets stretched so it fades fastest, while dark energy belongs to space itself and never thins out.</p>
+												<ul class="actions">
+													<li><a href="../animations/EnergyDensities.mp4" download class="button small icon solid fa-download">Download MP4 (1.7 MB)</a></li>
+												</ul>
+											</div>
+										</article>
+										<article>
+											<div class="image">
+												<video controls playsinline preload="none" poster="../animations/posters/RRLConeView.jpg">
+													<source src="../images/combScene.mp4" type="video/mp4" />
+												</video>
+											</div>
+											<div class="inner">
+												<h4>Radio Recombination Lines in the Light Cone</h4>
+												<p class="anim-meta">31 s &middot; 1080p</p>
+												<p>Looking down a light cone, radio recombination line emission from a different distance can land at the same observed frequency as the 21cm signal, sneaking into intensity maps as a contaminant.</p>
+												<ul class="actions">
+													<li><a href="../images/combScene.mp4" download="RRLConeView.mp4" class="button small icon solid fa-download">Download MP4 (1.5 MB)</a></li>
+												</ul>
+											</div>
+										</article>
+									</div>
 								</div>
 							</section>
 
@@ -472,7 +528,7 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 					<section id="footer">
 						<div class="container">
 							<ul class="copyright">
-								<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+								<li>&copy; 2026 Pip Petersen</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 							</ul>
 						</div>
 					</section>
@@ -480,13 +536,13 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 			</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<script src="../assets/js/jquery.min.js"></script>
+			<script src="../assets/js/jquery.scrollex.min.js"></script>
+			<script src="../assets/js/jquery.scrolly.min.js"></script>
+			<script src="../assets/js/browser.min.js"></script>
+			<script src="../assets/js/breakpoints.min.js"></script>
+			<script src="../assets/js/util.js"></script>
+			<script src="../assets/js/main.js?v=2026-12"></script>
 
 	</body>
 </html>

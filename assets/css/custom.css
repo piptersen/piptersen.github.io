@@ -1,0 +1,90 @@
+/* Site-specific additions on top of the HTML5 UP "Read Only" template. */
+
+/* ---------- CV ---------- */
+
+.cv-actions {
+	margin-bottom: 2em;
+}
+
+.cv-frame {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 8.5 / 11;      /* US letter, so a full page fits at any width */
+	max-height: 90vh;
+	border: solid 1px #eaeaea;
+	border-radius: 6px;
+	overflow: hidden;
+	background: #fafafa;
+}
+
+	.cv-frame iframe {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		border: 0;
+	}
+
+/* Phones and small tablets render embedded PDFs badly (or not at all),
+   so show only the buttons there. */
+@media screen and (max-width: 736px) {
+	.cv-frame {
+		display: none;
+	}
+
+	.cv-actions {
+		margin-bottom: 0;
+	}
+
+		.cv-actions li {
+			display: block;
+			width: 100%;
+		}
+
+			.cv-actions .button {
+				width: 100%;
+			}
+}
+
+/* ---------- Animations ---------- */
+
+.features article .image video {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 6px;
+	background: #0b111a;
+	aspect-ratio: 16 / 9;
+}
+
+.anim-meta {
+	color: #989898;
+	font-size: 0.85em;
+	margin: -0.75em 0 1em 0;
+}
+
+.features article .inner .actions {
+	margin-bottom: 0;
+}
+
+.credit-note {
+	border-left: solid 4px #4acaa8;
+	background: #f4fbf9;
+	border-radius: 0 6px 6px 0;
+	padding: 1.25em 1.5em;
+	margin: 0 0 3em 0;
+}
+
+	.credit-note > :last-child {
+		margin-bottom: 0;
+	}
+
+	.credit-note code {
+		white-space: normal;
+		background: #ffffff;
+		color: inherit;
+		border: solid 1px #d2f2e9;
+		border-radius: 4px;
+		padding: 0.1em 0.4em;
+		font-size: 0.85em;
+	}
